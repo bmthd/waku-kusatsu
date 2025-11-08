@@ -16,5 +16,11 @@ export default defineConfig({
         '~': path.resolve(process.cwd(), 'src'),
       },
     },
+    optimizeDeps: {
+      include: ['hoist-non-react-statics'],
+    },
+    ssr: {
+      noExternal: ['@yamada-ui/react', '@emotion/react'],
+    },
   },
 })

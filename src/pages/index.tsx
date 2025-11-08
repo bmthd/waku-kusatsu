@@ -1,19 +1,28 @@
 import { Link } from 'waku'
-import { Counter } from '../components/counter'
+import { Box, Heading, Text, TextLink } from '~/ui'
+// import { Counter } from '../components/counter'
 
 export default async function HomePage() {
   const data = await getData()
 
   return (
-    <div>
+    <Box>
       <title>{data.title}</title>
-      <h1 className="text-4xl font-bold tracking-tight">{data.headline}</h1>
-      <p>{data.body}</p>
-      <Counter />
-      <Link to="/about" className="mt-4 inline-block underline">
+      <Heading size="4xl" fontWeight="bold" letterSpacing="tight">
+        {data.headline}
+      </Heading>
+      <Text>{data.body}</Text>
+      {/* <Counter /> */}
+      <TextLink
+        as={Link}
+        to="/about"
+        mt={4}
+        display="inline-block"
+        textDecoration="underline"
+      >
         About page
-      </Link>
-    </div>
+      </TextLink>
+    </Box>
   )
 }
 
