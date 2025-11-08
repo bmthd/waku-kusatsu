@@ -1,4 +1,4 @@
-import { Link } from 'waku';
+import { Link } from 'waku'
 
 export const Header = () => {
   return (
@@ -7,5 +7,5 @@ export const Header = () => {
         <Link to="/">Waku starter</Link>
       </h2>
     </header>
-  );
-};
+  )
+}

@@ -1,8 +1,8 @@
-import { Link } from 'waku';
-import { Counter } from '../components/counter';
+import { Link } from 'waku'
+import { Counter } from '../components/counter'
 
 export default async function HomePage() {
-  const data = await getData();
+  const data = await getData()
 
   return (
     <div>
@@ -14,7 +14,7 @@ export default async function HomePage() {
         About page
       </Link>
     </div>
-  );
+  )
 }
 
 const getData = async () => {
@@ -22,13 +22,13 @@ const getData = async () => {
     title: 'Waku',
     headline: 'Waku',
     body: 'Hello world!',
-  };
+  }
 
-  return data;
-};
+  return data
+}
 
 export const getConfig = async () => {
   return {
     render: 'static',
-  } as const;
-};
+  } as const
+}

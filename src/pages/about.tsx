@@ -1,7 +1,7 @@
-import { Link } from 'waku';
+import { Link } from 'waku'
 
 export default async function AboutPage() {
-  const data = await getData();
+  const data = await getData()
 
   return (
     <div>
@@ -12,7 +12,7 @@ export default async function AboutPage() {
         Return home
       </Link>
     </div>
-  );
+  )
 }
 
 const getData = async () => {
@@ -20,13 +20,13 @@ const getData = async () => {
     title: 'About',
     headline: 'About Waku',
     body: 'The minimal React framework',
-  };
+  }
 
-  return data;
-};
+  return data
+}
 
 export const getConfig = async () => {
   return {
     render: 'static',
-  } as const;
-};
+  } as const
+}

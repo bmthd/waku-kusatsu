@@ -1,13 +1,11 @@
-import '../styles.css';
+import type { ReactNode } from 'react'
+import { Footer } from '../components/footer'
+import { Header } from '../components/header'
 
-import type { ReactNode } from 'react';
-import { Footer } from '../components/footer';
-import { Header } from '../components/header';
-
-type RootLayoutProps = { children: ReactNode };
+type RootLayoutProps = { children: ReactNode }
 
 export default async function RootLayout({ children }: RootLayoutProps) {
-  const data = await getData();
+  const data = await getData()
 
   return (
     <div className="font-['Nunito']">
@@ -26,20 +24,20 @@ export default async function RootLayout({ children }: RootLayoutProps) {
       </main>
       <Footer />
     </div>
-  );
+  )
 }
 
 const getData = async () => {
   const data = {
     description: 'An internet website!',
     icon: '/images/favicon.png',
-  };
+  }
 
-  return data;
-};
+  return data
+}
 
 export const getConfig = async () => {
   return {
     render: 'static',
-  } as const;
-};
+  } as const
+}

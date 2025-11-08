@@ -14,5 +14,5 @@ export const Footer = () => {
         to learn more
       </div>
     </footer>
-  );
-};
+  )
+}
