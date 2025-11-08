@@ -33,6 +33,13 @@
     "@yamada-ui/cli": "^2.0.5",
     "babel-plugin-react-compiler": "1.0.0",
     "lefthook": "^2.0.2",
-    "typescript": "5.9.3"
+    "typescript": "5.9.3",
+    "vite-plugin-cjs-interop": "^2.3.0"
+  },
+  "resolutions": {
+    "prop-types": "^15.8.1"
+  },
+  "overrides": {
+    "prop-types": "^15.8.1"
   }
 }
